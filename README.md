@@ -20,6 +20,7 @@
 | [0084-largest-rectangle-in-histogram](https://github.com/roshani0987/DSA-Leetcode/tree/master/0084-largest-rectangle-in-histogram) |
 | [0493-reverse-pairs](https://github.com/roshani0987/DSA-Leetcode/tree/master/0493-reverse-pairs) |
 | [0724-find-pivot-index](https://github.com/roshani0987/DSA-Leetcode/tree/master/0724-find-pivot-index) |
+| [1202-smallest-string-with-swaps](https://github.com/roshani0987/DSA-Leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1386-cinema-seat-allocation](https://github.com/roshani0987/DSA-Leetcode/tree/master/1386-cinema-seat-allocation) |
 | [1472-design-browser-history](https://github.com/roshani0987/DSA-Leetcode/tree/master/1472-design-browser-history) |
 | [1563-stone-game-v](https://github.com/roshani0987/DSA-Leetcode/tree/master/1563-stone-game-v) |
@@ -44,6 +45,7 @@
 | [0047-permutations-ii](https://github.com/roshani0987/DSA-Leetcode/tree/master/0047-permutations-ii) |
 | [0049-group-anagrams](https://github.com/roshani0987/DSA-Leetcode/tree/master/0049-group-anagrams) |
 | [0147-insertion-sort-list](https://github.com/roshani0987/DSA-Leetcode/tree/master/0147-insertion-sort-list) |
+| [1202-smallest-string-with-swaps](https://github.com/roshani0987/DSA-Leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [3731-find-missing-elements](https://github.com/roshani0987/DSA-Leetcode/tree/master/3731-find-missing-elements) |
 ## Hash Table
 |  |
@@ -53,6 +55,7 @@
 | [0049-group-anagrams](https://github.com/roshani0987/DSA-Leetcode/tree/master/0049-group-anagrams) |
 | [0076-minimum-window-substring](https://github.com/roshani0987/DSA-Leetcode/tree/master/0076-minimum-window-substring) |
 | [0208-implement-trie-prefix-tree](https://github.com/roshani0987/DSA-Leetcode/tree/master/0208-implement-trie-prefix-tree) |
+| [1202-smallest-string-with-swaps](https://github.com/roshani0987/DSA-Leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1386-cinema-seat-allocation](https://github.com/roshani0987/DSA-Leetcode/tree/master/1386-cinema-seat-allocation) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/roshani0987/DSA-Leetcode/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/roshani0987/DSA-Leetcode/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
@@ -112,6 +115,7 @@
 | [0125-valid-palindrome](https://github.com/roshani0987/DSA-Leetcode/tree/master/0125-valid-palindrome) |
 | [0208-implement-trie-prefix-tree](https://github.com/roshani0987/DSA-Leetcode/tree/master/0208-implement-trie-prefix-tree) |
 | [0301-remove-invalid-parentheses](https://github.com/roshani0987/DSA-Leetcode/tree/master/0301-remove-invalid-parentheses) |
+| [1202-smallest-string-with-swaps](https://github.com/roshani0987/DSA-Leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/roshani0987/DSA-Leetcode/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/roshani0987/DSA-Leetcode/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/roshani0987/DSA-Leetcode/tree/master/3090-maximum-length-substring-with-two-occurrences) |
@@ -252,6 +256,7 @@
 | [0110-balanced-binary-tree](https://github.com/roshani0987/DSA-Leetcode/tree/master/0110-balanced-binary-tree) |
 | [0112-path-sum](https://github.com/roshani0987/DSA-Leetcode/tree/master/0112-path-sum) |
 | [0113-path-sum-ii](https://github.com/roshani0987/DSA-Leetcode/tree/master/0113-path-sum-ii) |
+| [1202-smallest-string-with-swaps](https://github.com/roshani0987/DSA-Leetcode/tree/master/1202-smallest-string-with-swaps) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -311,6 +316,7 @@
 | [0102-binary-tree-level-order-traversal](https://github.com/roshani0987/DSA-Leetcode/tree/master/0102-binary-tree-level-order-traversal) |
 | [0112-path-sum](https://github.com/roshani0987/DSA-Leetcode/tree/master/0112-path-sum) |
 | [0301-remove-invalid-parentheses](https://github.com/roshani0987/DSA-Leetcode/tree/master/0301-remove-invalid-parentheses) |
+| [1202-smallest-string-with-swaps](https://github.com/roshani0987/DSA-Leetcode/tree/master/1202-smallest-string-with-swaps) |
 ## Trie
 |  |
 | ------- |
@@ -331,4 +337,8 @@
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/roshani0987/DSA-Leetcode/tree/master/1201-ugly-number-iii) |
+## Union-Find
+|  |
+| ------- |
+| [1202-smallest-string-with-swaps](https://github.com/roshani0987/DSA-Leetcode/tree/master/1202-smallest-string-with-swaps) |
 <!---LeetCode Topics End-->
