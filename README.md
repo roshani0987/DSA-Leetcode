@@ -26,6 +26,7 @@
 | [1563-stone-game-v](https://github.com/roshani0987/DSA-Leetcode/tree/master/1563-stone-game-v) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/roshani0987/DSA-Leetcode/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/roshani0987/DSA-Leetcode/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
+| [1992-find-all-groups-of-farmland](https://github.com/roshani0987/DSA-Leetcode/tree/master/1992-find-all-groups-of-farmland) |
 | [2029-stone-game-ix](https://github.com/roshani0987/DSA-Leetcode/tree/master/2029-stone-game-ix) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/roshani0987/DSA-Leetcode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2097-valid-arrangement-of-pairs](https://github.com/roshani0987/DSA-Leetcode/tree/master/2097-valid-arrangement-of-pairs) |
@@ -199,6 +200,7 @@
 | [0059-spiral-matrix-ii](https://github.com/roshani0987/DSA-Leetcode/tree/master/0059-spiral-matrix-ii) |
 | [0063-unique-paths-ii](https://github.com/roshani0987/DSA-Leetcode/tree/master/0063-unique-paths-ii) |
 | [0079-word-search](https://github.com/roshani0987/DSA-Leetcode/tree/master/0079-word-search) |
+| [1992-find-all-groups-of-farmland](https://github.com/roshani0987/DSA-Leetcode/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/roshani0987/DSA-Leetcode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Algorithm X
 |  |
@@ -268,6 +270,7 @@
 | [0113-path-sum-ii](https://github.com/roshani0987/DSA-Leetcode/tree/master/0113-path-sum-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/roshani0987/DSA-Leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/roshani0987/DSA-Leetcode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1992-find-all-groups-of-farmland](https://github.com/roshani0987/DSA-Leetcode/tree/master/1992-find-all-groups-of-farmland) |
 | [2097-valid-arrangement-of-pairs](https://github.com/roshani0987/DSA-Leetcode/tree/master/2097-valid-arrangement-of-pairs) |
 ## Divide and Conquer
 |  |
@@ -331,6 +334,7 @@
 | [0301-remove-invalid-parentheses](https://github.com/roshani0987/DSA-Leetcode/tree/master/0301-remove-invalid-parentheses) |
 | [1202-smallest-string-with-swaps](https://github.com/roshani0987/DSA-Leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/roshani0987/DSA-Leetcode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1992-find-all-groups-of-farmland](https://github.com/roshani0987/DSA-Leetcode/tree/master/1992-find-all-groups-of-farmland) |
 ## Trie
 |  |
 | ------- |
