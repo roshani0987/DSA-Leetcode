@@ -34,6 +34,7 @@
 | [2301-match-substring-after-replacement](https://github.com/roshani0987/DSA-Leetcode/tree/master/2301-match-substring-after-replacement) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/roshani0987/DSA-Leetcode/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 | [3731-find-missing-elements](https://github.com/roshani0987/DSA-Leetcode/tree/master/3731-find-missing-elements) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/roshani0987/DSA-Leetcode/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Two Pointers
 |  |
 | ------- |
@@ -220,6 +221,7 @@
 | [0095-unique-binary-search-trees-ii](https://github.com/roshani0987/DSA-Leetcode/tree/master/0095-unique-binary-search-trees-ii) |
 | [1563-stone-game-v](https://github.com/roshani0987/DSA-Leetcode/tree/master/1563-stone-game-v) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/roshani0987/DSA-Leetcode/tree/master/2088-count-fertile-pyramids-in-a-land) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/roshani0987/DSA-Leetcode/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Recursion
 |  |
 | ------- |
