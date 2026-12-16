@@ -270,6 +270,7 @@
 | [0110-balanced-binary-tree](https://github.com/roshani0987/DSA-Leetcode/tree/master/0110-balanced-binary-tree) |
 | [0112-path-sum](https://github.com/roshani0987/DSA-Leetcode/tree/master/0112-path-sum) |
 | [0113-path-sum-ii](https://github.com/roshani0987/DSA-Leetcode/tree/master/0113-path-sum-ii) |
+| [0226-invert-binary-tree](https://github.com/roshani0987/DSA-Leetcode/tree/master/0226-invert-binary-tree) |
 | [1202-smallest-string-with-swaps](https://github.com/roshani0987/DSA-Leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/roshani0987/DSA-Leetcode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1992-find-all-groups-of-farmland](https://github.com/roshani0987/DSA-Leetcode/tree/master/1992-find-all-groups-of-farmland) |
@@ -316,6 +317,7 @@
 | [0110-balanced-binary-tree](https://github.com/roshani0987/DSA-Leetcode/tree/master/0110-balanced-binary-tree) |
 | [0112-path-sum](https://github.com/roshani0987/DSA-Leetcode/tree/master/0112-path-sum) |
 | [0113-path-sum-ii](https://github.com/roshani0987/DSA-Leetcode/tree/master/0113-path-sum-ii) |
+| [0226-invert-binary-tree](https://github.com/roshani0987/DSA-Leetcode/tree/master/0226-invert-binary-tree) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -328,11 +330,13 @@
 | [0110-balanced-binary-tree](https://github.com/roshani0987/DSA-Leetcode/tree/master/0110-balanced-binary-tree) |
 | [0112-path-sum](https://github.com/roshani0987/DSA-Leetcode/tree/master/0112-path-sum) |
 | [0113-path-sum-ii](https://github.com/roshani0987/DSA-Leetcode/tree/master/0113-path-sum-ii) |
+| [0226-invert-binary-tree](https://github.com/roshani0987/DSA-Leetcode/tree/master/0226-invert-binary-tree) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [0102-binary-tree-level-order-traversal](https://github.com/roshani0987/DSA-Leetcode/tree/master/0102-binary-tree-level-order-traversal) |
 | [0112-path-sum](https://github.com/roshani0987/DSA-Leetcode/tree/master/0112-path-sum) |
+| [0226-invert-binary-tree](https://github.com/roshani0987/DSA-Leetcode/tree/master/0226-invert-binary-tree) |
 | [0301-remove-invalid-parentheses](https://github.com/roshani0987/DSA-Leetcode/tree/master/0301-remove-invalid-parentheses) |
 | [1202-smallest-string-with-swaps](https://github.com/roshani0987/DSA-Leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/roshani0987/DSA-Leetcode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
