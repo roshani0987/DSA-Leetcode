@@ -59,6 +59,7 @@
 | [0049-group-anagrams](https://github.com/roshani0987/DSA-Leetcode/tree/master/0049-group-anagrams) |
 | [0147-insertion-sort-list](https://github.com/roshani0987/DSA-Leetcode/tree/master/0147-insertion-sort-list) |
 | [1202-smallest-string-with-swaps](https://github.com/roshani0987/DSA-Leetcode/tree/master/1202-smallest-string-with-swaps) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/roshani0987/DSA-Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3731-find-missing-elements](https://github.com/roshani0987/DSA-Leetcode/tree/master/3731-find-missing-elements) |
 ## Hash Table
 |  |
@@ -74,6 +75,7 @@
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/roshani0987/DSA-Leetcode/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [2301-match-substring-after-replacement](https://github.com/roshani0987/DSA-Leetcode/tree/master/2301-match-substring-after-replacement) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/roshani0987/DSA-Leetcode/tree/master/3090-maximum-length-substring-with-two-occurrences) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/roshani0987/DSA-Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3731-find-missing-elements](https://github.com/roshani0987/DSA-Leetcode/tree/master/3731-find-missing-elements) |
 ## Math
 |  |
@@ -139,6 +141,7 @@
 | [2301-match-substring-after-replacement](https://github.com/roshani0987/DSA-Leetcode/tree/master/2301-match-substring-after-replacement) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/roshani0987/DSA-Leetcode/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/roshani0987/DSA-Leetcode/tree/master/3090-maximum-length-substring-with-two-occurrences) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/roshani0987/DSA-Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3884-first-matching-character-from-both-ends](https://github.com/roshani0987/DSA-Leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Sliding Window
 |  |
@@ -176,6 +179,7 @@
 | [1386-cinema-seat-allocation](https://github.com/roshani0987/DSA-Leetcode/tree/master/1386-cinema-seat-allocation) |
 | [2029-stone-game-ix](https://github.com/roshani0987/DSA-Leetcode/tree/master/2029-stone-game-ix) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/roshani0987/DSA-Leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/roshani0987/DSA-Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Minimax
 |  |
 | ------- |
@@ -184,6 +188,7 @@
 |  |
 | ------- |
 | [2029-stone-game-ix](https://github.com/roshani0987/DSA-Leetcode/tree/master/2029-stone-game-ix) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/roshani0987/DSA-Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Game Theory
 |  |
 | ------- |
